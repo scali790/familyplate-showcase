@@ -31,6 +31,16 @@ Weekly meal planning creates repeated decisions: what to cook, whether everyone 
 
 FamilyPlate turns those decisions into a shared workflow. Instead of one person planning in isolation, the household can participate in the plan and the product can learn from those signals over time.
 
+## Example: one weekly plan, fewer dinner decisions
+
+*Illustrative household, not a customer record.*
+
+1. A household sets its preferences and generates a week of dinners.
+2. Family members vote on the options and swap a meal that does not work for them.
+3. The final plan becomes a grocery list.
+
+**My contribution:** I took the product from concept to a working beta, designing the planning flow, AI outputs and household voting.
+
 ## Product approach
 
 FamilyPlate is designed as a complete family meal-planning system rather than a standalone recipe generator.
