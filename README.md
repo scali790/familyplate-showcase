@@ -2,6 +2,10 @@
 
 **AI-powered family meal planning where everyone gets a vote.**
 
+![Fictional household and meals · no personal preference data](assets/workflow-mockup.svg)
+
+*Illustrative mockup with fictional data. It shows the workflow, not a screenshot of the product.*
+
 Official website: https://www.familyplate.ai
 
 This repository is the official public product profile for **FamilyPlate**, the family meal planning product available at **familyplate.ai**.
